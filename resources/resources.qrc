@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/">
+        <!-- Icons -->
+        <file>icons/home.svg</file>
+        <file>icons/newspaper.svg</file>
+        <file>icons/settings.svg</file>
+        <file>icons/gamepad-2.svg</file>
+        <file>icons/chevron-down.svg</file>
+        <file>icons/plus-circle.svg</file>
+        <file>icons/play.svg</file>
+        <file>icons/zap.svg</file>
+        <file>icons/shield.svg</file>
+        <file>icons/trophy.svg</file>
+        <file>icons/refresh-ccw.svg</file>
+        <file>icons/monitor.svg</file>
+        <file>icons/volume-2.svg</file>
+        <file>icons/check.svg</file>
+
+        <!-- Application Logo -->
+        <file>icon/logo.png</file>
+
+        <!-- Images (optional - app works without these) -->
+        <!-- <file>images/background.jpg</file> -->
+        <!-- <file>images/custom-ava.png</file> -->
+        <!-- <file>images/avatar-steve.jpg</file> -->
+        <!-- <file>images/avatar-alex.jpg</file> -->
+
+        <!-- Fonts (optional - system fonts will be used as fallback) -->
+        <!-- <file>fonts/Inter-Regular.ttf</file> -->
+        <!-- <file>fonts/Inter-Medium.ttf</file> -->
+        <!-- <file>fonts/Inter-SemiBold.ttf</file> -->
+        <!-- <file>fonts/Inter-Bold.ttf</file> -->
+        <!-- <file>fonts/Inter-Black.ttf</file> -->
+
+        <!-- Stylesheet -->
+        <file>../launcher/ui/styles/modern-glass.qss</file>
+    </qresource>
+</RCC>

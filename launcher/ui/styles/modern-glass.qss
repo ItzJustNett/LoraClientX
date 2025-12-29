@@ -1,0 +1,564 @@
+/*
+ * Xoperr Client - Modern Glassmorphism Theme
+ * Based on the web design with purple/fuchsia gradients
+ */
+
+/* Main Window - Dark background */
+QMainWindow {
+    background-color: #111827;
+}
+
+/* Default Button Styles - Enhanced Glassmorphism */
+QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(255, 255, 255, 0.08),
+                               stop:1 rgba(0, 0, 0, 0.4));
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    color: white;
+    padding: 14px 28px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.3),
+                               stop:1 rgba(0, 0, 0, 0.6));
+    border: 2px solid rgba(217, 70, 239, 0.6);
+    color: #f0abfc;
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.4),
+                               stop:1 rgba(88, 28, 135, 0.6));
+    border: 2px solid #d946ef;
+    color: white;
+}
+
+QPushButton:disabled {
+    background: rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.03);
+    color: #4b5563;
+}
+
+/* Central Widget - Glass Container */
+#centralWidget {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(17, 24, 39, 0.9),
+                                stop:1 rgba(88, 28, 135, 0.4));
+    border-radius: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Modern Header Bar */
+#modernHeader {
+    background: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Sidebar Navigation */
+#sidebarWidget {
+    background: rgba(0, 0, 0, 0.4);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    border-top-left-radius: 40px;
+    border-bottom-left-radius: 40px;
+}
+
+/* Sidebar Buttons - Enhanced Glassmorphism */
+#sidebarWidget QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(255, 255, 255, 0.03),
+                               stop:1 rgba(0, 0, 0, 0.2));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    color: #9ca3af;
+    padding: 16px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#sidebarWidget QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.2),
+                               stop:1 rgba(88, 28, 135, 0.1));
+    border: 1px solid rgba(217, 70, 239, 0.4);
+    color: white;
+}
+
+#sidebarWidget QPushButton:checked {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.35),
+                               stop:1 rgba(88, 28, 135, 0.2));
+    border: 2px solid #d946ef;
+    color: #f0abfc;
+    font-weight: 700;
+}
+
+#sidebarWidget QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.25),
+                               stop:1 rgba(88, 28, 135, 0.15));
+    border: 1px solid rgba(217, 70, 239, 0.6);
+    color: white;
+}
+
+/* Main Content Area */
+#contentArea {
+    background: transparent;
+    border: none;
+}
+
+/* Header Area */
+#headerWidget {
+    background: transparent;
+    border: none;
+    min-height: 96px;
+}
+
+/* Connection Status */
+#connectionStatus {
+    color: #6b7280;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#statusDot {
+    border-radius: 6px;
+    border: 2px solid #111827;
+    min-width: 12px;
+    max-width: 12px;
+    min-height: 12px;
+    max-height: 12px;
+}
+
+#statusDot[online="true"] {
+    background: #22c55e;
+}
+
+#statusDot[online="false"] {
+    background: #6b7280;
+}
+
+/* Version Button - Enhanced Glassmorphism */
+#versionButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(255, 255, 255, 0.1),
+                               stop:1 rgba(0, 0, 0, 0.5));
+    border: 2px solid rgba(217, 70, 239, 0.4);
+    border-radius: 16px;
+    padding: 16px 32px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#versionButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.25),
+                               stop:1 rgba(0, 0, 0, 0.7));
+    border: 2px solid rgba(217, 70, 239, 0.8);
+    color: #f0abfc;
+}
+
+#versionButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.35),
+                               stop:1 rgba(88, 28, 135, 0.5));
+    border: 2px solid #d946ef;
+    color: white;
+}
+
+/* User Card - Enhanced Glassmorphism */
+#userCard {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(255, 255, 255, 0.06),
+                               stop:1 rgba(0, 0, 0, 0.4));
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 28px;
+    padding: 10px 18px;
+}
+
+#userCard:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.15),
+                               stop:1 rgba(0, 0, 0, 0.6));
+    border: 2px solid rgba(217, 70, 239, 0.4);
+}
+
+#userCard:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                               stop:0 rgba(217, 70, 239, 0.25),
+                               stop:1 rgba(88, 28, 135, 0.3));
+    border: 2px solid rgba(217, 70, 239, 0.6);
+}
+
+#userCard #username {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#userCard #accountType {
+    color: #6b7280;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2.4px;
+}
+
+#userCard #avatar {
+    border: 2px solid #d946ef;
+    border-radius: 20px;
+    min-width: 40px;
+    max-width: 40px;
+    min-height: 40px;
+    max-height: 40px;
+}
+
+#userCard #avatar[fallback="true"] {
+    background: #d946ef;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel[class="chevronFallback"] {
+    color: #6b7280;
+    font-size: 10px;
+}
+
+QLabel[class="avatarFallback"] {
+    font-size: 64px;
+    font-weight: 900;
+    color: #d946ef;
+}
+
+/* Home View - Hero Section */
+#homeView {
+    background: transparent;
+}
+
+#titleLabel {
+    font-size: 48px;
+    font-weight: 900;
+    font-style: italic;
+    color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                          stop:0 white,
+                          stop:0.5 #f0abfc,
+                          stop:1 #d946ef);
+    letter-spacing: -2px;
+}
+
+/* Launch Button */
+#launchButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                               stop:0 #c026d3,
+                               stop:1 #4f46e5);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 24px;
+    color: white;
+    font-size: 24px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-style: italic;
+    padding: 24px 48px;
+    min-width: 288px;
+    min-height: 96px;
+}
+
+#launchButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                               stop:0 #d946ef,
+                               stop:1 #6366f1);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+#launchButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                               stop:0 #a21caf,
+                               stop:1 #4338ca);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+#launchButton:disabled {
+    background: rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.05);
+    color: #6b7280;
+}
+
+/* Info Cards (Bottom of Home View) */
+QWidget[class="infoCard"] {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 32px;
+    padding: 24px;
+}
+
+QWidget[class="infoCard"]:hover {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+QWidget[class="infoCard"] QLabel {
+    color: white;
+}
+
+QWidget[class="infoCardIcon"] {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+QLabel[class="infoCardTitle"] {
+    color: #6b7280;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2.4px;
+}
+
+QLabel[class="infoCardValue"] {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Identity/Persona Cards */
+QWidget[class="identityCard"],
+QPushButton[class="identityCard"] {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 12px 24px;
+}
+
+QLabel[class="identityLabel"] {
+    color: #6b7280;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2.4px;
+}
+
+QLabel[class="identityValue"] {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel[class="personaValue"] {
+    color: #d946ef;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Identity Card Divider */
+QFrame[class="identityDivider"] {
+    background: rgba(255, 255, 255, 0.1);
+    max-width: 1px;
+}
+
+/* Active Identity Badge */
+QLabel[class="activeIdentityBadge"] {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 8px 24px;
+    font-size: 10px;
+    font-weight: 900;
+    color: #d946ef;
+    letter-spacing: 4px;
+}
+
+/* Settings View */
+#settingsView {
+    background: transparent;
+}
+
+QWidget[class="settingsSection"] {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+QLabel[class="settingsSectionTitle"] {
+    color: #d946ef;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+QLabel[class="settingsLabel"] {
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+QLabel[class="settingsValue"] {
+    color: white;
+    font-family: monospace;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+/* Sliders */
+QSlider::groove:horizontal {
+    background: #374151;
+    height: 8px;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #d946ef;
+    width: 20px;
+    height: 20px;
+    margin: -6px 0;
+    border-radius: 10px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #d946ef;
+    border-radius: 4px;
+}
+
+/* Combo Box / Dropdown */
+QComboBox {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 4px 8px;
+    color: white;
+    font-size: 12px;
+}
+
+QComboBox:hover {
+    border-color: #d946ef;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+QComboBox QAbstractItemView {
+    background: #1f2937;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    selection-background-color: #d946ef;
+    color: white;
+}
+
+/* ScrollBar */
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* Logo - Enhanced with Border */
+#logoButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                               stop:0 #c026d3,
+                               stop:1 #4f46e5);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 14px;
+    min-width: 48px;
+    max-width: 48px;
+    min-height: 48px;
+    max-height: 48px;
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    font-style: italic;
+}
+
+#logoButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                               stop:0 #d946ef,
+                               stop:1 #6366f1);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Active Tab Indicator */
+QWidget[class="activeTabIndicator"] {
+    background: #d946ef;
+    border-radius: 2px;
+    min-width: 4px;
+    max-width: 4px;
+    min-height: 32px;
+}
+
+/* News View */
+#newsView {
+    background: transparent;
+}
+
+QWidget[class="newsItem"] {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+QWidget[class="newsItem"]:hover {
+    background: rgba(0, 0, 0, 0.5);
+    border-color: rgba(217, 70, 239, 0.3);
+}
+
+QLabel[class="newsTitle"] {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QLabel[class="newsDate"] {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+/* Version Cards */
+QWidget[class="versionCard"] {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+QWidget[class="versionCard"]:hover {
+    background: rgba(0, 0, 0, 0.5);
+    border-color: rgba(217, 70, 239, 0.3);
+}
+
+QLabel[class="versionName"] {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel[class="versionDescription"] {
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+QLabel[class="versionDate"] {
+    color: #6b7280;
+    font-size: 12px;
+}
